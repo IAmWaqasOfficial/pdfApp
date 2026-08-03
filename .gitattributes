@@ -1,0 +1,8 @@
+# GitHub Linguist overrides
+# Mark platform-specific scaffold files as vendored so GitHub detects Dart/Flutter
+windows/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+
+# Keep Dart files as the primary language
+*.dart linguist-detectable=true linguist-language=Dart
